@@ -1,0 +1,10 @@
+unsloth
+torch
+transformers
+peft
+trl
+datasets
+fastapi
+uvicorn
+pydantic
+requests
